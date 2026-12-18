@@ -13,7 +13,7 @@ COPY /observability-operator/LICENSE LICENSE
 COPY /bundle-patches/render_templates .
 
 # Get yq from konflux CI
-FROM quay.io/konflux-ci/yq@sha256:9b73d39c362692d0bc5787c2b5e955cd54713e6bb97195a0fb2e87a6557040ee AS parser
+FROM quay.io/konflux-ci/yq@sha256:f8baaa8588eab4b0af325fa8ab0dd7de3558f6355b12d47b5a938178607339f8 AS parser
 
 # Run template rendering
 FROM builder as final
