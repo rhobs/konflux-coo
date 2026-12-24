@@ -24,7 +24,7 @@ RUN VERSION="$(tr -d ' \t\n\r' < VERSION)" && \
   -X github.com/prometheus/common/version.Version=${VERSION}" \
   -o admission-webhook ./cmd/admission-webhook/
 
-FROM registry.redhat.io/ubi9/ubi-minimal:latest@sha256:d235f607e1d6d833f031db107dc42206e4dd4d5aa9142c43d3771fb7f9bea76a
+FROM registry.redhat.io/ubi9/ubi-minimal:latest@sha256:66d1fdeeb28ccb47a769750494fddba2b23ddbca7dc3958f67ede3ff1d501b3d
 
 COPY --from=builder /workspace/admission-webhook /bin/admission-webhook
 COPY --from=builder /workspace/LICENSE      /licenses/.
