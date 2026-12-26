@@ -31,7 +31,7 @@ spec:
       description: The submodule version derived from git describe.
   steps:
     - name: use-trusted-artifact
-      image: quay.io/konflux-ci/build-trusted-artifacts:latest@sha256:462c2474e67bd752592678058801b0d27a5ea4852b70e829e3e6c245bdeea348
+      image: quay.io/konflux-ci/build-trusted-artifacts:latest@sha256:02525f7aabd583d132de45af02b67fc32e3440661a319dc281f23bfbfce0d66c
       args:
         - use
         - $(params.SOURCE-ARTIFACT)=/tekton/home/source
